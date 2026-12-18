@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "com.aiplayer.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"DebugScreenOverlayMixin",
+		"PlayerInfoSkinMixin",
+		"TextureUrlCheckerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

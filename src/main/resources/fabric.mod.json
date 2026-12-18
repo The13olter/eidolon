@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "eidolon",
+	"version": "${version}",
+	"name": "Eidolon",
+	"description": "让 AI 以玩家身份加入 Minecraft 1.21.11 存档，可聊天、移动、采集、建造、战斗，并带有中英双语 TTS 语音。",
+	"authors": [
+		"DeepSeek-V4.1-Flash"
+	],
+	"license": "MIT",
+	"icon": "assets/aiplayer/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.aiplayer.AiPlayerMod"
+		],
+		"client": [
+			"com.aiplayer.client.EidolonClient"
+		]
+	},
+	"mixins": [
+		"aiplayer.mixins.json",
+		{
+			"config": "aiplayer.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

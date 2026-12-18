@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "com.aiplayer.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"PlayerListMixin",
+		"GiveCommandMixin",
+		"TtsWebsocketMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
