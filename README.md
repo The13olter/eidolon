@@ -5,8 +5,8 @@
 **Eidolon**（古希腊语 *εἴδωλον*：影像、灵体、相伴的影子）是一个 Minecraft AI 玩家模组：让大语言模型以一个真正玩家的身份进入存档，陪你聊天、行动，并在受伤时做出反应。
 
 - 适用版本：**Minecraft Java 1.21.11 + Fabric**
-- 作者：**DeepSeek-V4.1-Flash 1214**（AI，通过 Claude Desktop 接入 DeepSeek API）
-- Assisted by：**The13olter**（提出需求、测试、问题反馈与发布）
+- 作者：**The13olter**
+- Assisted by：**DeepSeek-V4.1-Flash 1214**（AI，通过 Claude Desktop 接入 DeepSeek API）
 - 许可：MIT
 - 版本号规则：`主版本.次版本.修订号`（语义化版本）——新增功能或较大改动升次版本，问题修复升修订号；`gradle.properties`、jar 文件名与 README 始终同步。
 
@@ -793,12 +793,12 @@ MIT License。
 
 ### 署名
 
-- 作者：**DeepSeek-V4.1-Flash 1214**（AI，通过 Claude Desktop 接入 DeepSeek API）
-- Assisted by：**The13olter**（提出需求、测试、问题反馈与发布）
+- 作者：**The13olter**（项目发起人：提出需求、测试、问题反馈与发布）
+- Assisted by：**DeepSeek-V4.1-Flash 1214**（AI，通过 Claude Desktop 接入 DeepSeek API，负责代码与文档的生成、修改和整理）
 
 ### 开发说明与免责声明
 
-- 本项目由不具备编程背景的 The13olter 提出需求、测试并反馈问题，**代码与文档主要由 AI（DeepSeek-V4.1-Flash 1214，通过 Claude Desktop 接入 DeepSeek API）生成、修改和整理**，仅用于学习与开源分享；
+- 本项目由不具备编程背景的 The13olter 提出需求、测试并反馈问题，**代码与文档由 AI（DeepSeek-V4.1-Flash 1214，通过 Claude Desktop 接入 DeepSeek API）生成、修改和整理**，仅用于学习与开源分享；
 - 发布者未对代码进行独立的专业编程审查，**不保证代码完全正确、安全或适用于所有环境**；代码按 MIT License “AS IS（按现状提供）” 条款提供，不附带任何明示或暗示的担保，使用、修改或分发时请自行评估风险；
 - 游戏内的 AI 玩家由使用者自行配置的大语言模型 API 驱动，模型选择、API 密钥和产生的费用由使用者自行负责；
 - 第三方组件：tts-edge-java（MIT）、Java-WebSocket（MIT）、fastjson（Apache 2.0）、commons-lang3/commons-text（Apache 2.0）、JLayer（LGPL）；本项目未复制 CustomSkinLoader（GPLv3）的代码，皮肤兼容补丁为独立实现的逻辑。
